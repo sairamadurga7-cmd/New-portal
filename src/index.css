@@ -1,0 +1,64 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-serif: 'Playfair Display', Georgia, Cambria, serif;
+    --font-editorial: 'Newsreader', Georgia, serif;
+    --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  }
+
+  body {
+    font-family: var(--font-sans);
+    background-color: #FAF8F5;
+    color: #1A1918;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .dark body {
+    background-color: #0E1013;
+    color: #F3F1ED;
+  }
+}
+
+.font-serif-display {
+  font-family: 'Playfair Display', Georgia, serif;
+}
+
+.font-editorial {
+  font-family: 'Newsreader', Georgia, serif;
+}
+
+/* Editorial Drop Cap */
+.editorial-dropcap::first-letter {
+  font-family: 'Playfair Display', Georgia, serif;
+  float: left;
+  font-size: 3.5rem;
+  line-height: 0.85;
+  padding-top: 4px;
+  padding-right: 8px;
+  padding-bottom: 2px;
+  font-weight: 800;
+  color: #1a1918;
+}
+
+.dark .editorial-dropcap::first-letter {
+  color: #f3f1ed;
+}
+
+/* Classic Newspaper Rule Lines */
+.editorial-rule-double {
+  border-top: 3px double #33312e;
+}
+
+.dark .editorial-rule-double {
+  border-top: 3px double #3a3f47;
+}
+
+/* Fine hairline borders */
+.border-paper {
+  border-color: rgba(40, 35, 30, 0.12);
+}
+
+.dark .border-paper {
+  border-color: rgba(240, 235, 225, 0.12);
+}

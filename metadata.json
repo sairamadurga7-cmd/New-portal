@@ -1,0 +1,6 @@
+{
+  "name": "NewsHub AI",
+  "description": "A modern AI-powered news platform featuring category filtering, article search, AI bullet-point summaries, Ask AI article chat, automated sentiment analysis, bookmarks, trending news, and dark mode.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
